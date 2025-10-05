@@ -1,0 +1,19 @@
+1) Data validation
+-> Great Expectations ensures data quality and schema consistency
+
+2) Modelling
+-> XGBoost classifier handles the binary prediction task
+-> XGBoost gave the best prediction :) -> need to learn more because it's beating most
+
+3) Containerization
+->Docker packages the application for consistent deployment
+
+4) ML Tracking
+-> MLFlow logs experiments, metrics, and artifcts
+
+5) Serving
+->FastAPI provides REST endpoints and Gradio offers web UI
+
+6) Deployment
+-> AWS ECS hosts the containerized application
+-> Serverless solution called Fargate

@@ -1,0 +1,8 @@
+This is how to do the report once done:
+
+1) Explain the data and the problem - > basically, why are we doing this research?
+-> explain the size of the dataset, and the type of dataset. Is it a supervised? unsupervised?
+-> what type of classification is it etc.
+-> what features do we have?
+-> include the link to the dataset
+-> what is the matrix? what is the kpi / what is important for the client? -> is it the precision, recall? F1-score etc?
