@@ -5,6 +5,8 @@
 -> XGBoost classifier handles the binary prediction task
 -> XGBoost gave the best prediction :) -> need to learn more because it's beating most
 
+Phase 3-4: Turning notebooks into python scripts(modules) -> decoupling
+
 3) Containerization
 ->Docker packages the application for consistent deployment
 
